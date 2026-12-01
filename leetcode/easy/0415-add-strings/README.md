@@ -47,53 +47,40 @@ Output: "0"
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 49.34%)  
-**Memory:** 8.9 MB (beats 89.77%)  
-**Submitted:** 2026-11-30T20:10:21.641Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 9 MB (beats 89.61%)  
+**Submitted:** 2026-12-01T20:16:20.074Z  
 
 ```cpp
 class Solution {
 public:
     string addStrings(string num1, string num2) {
-        int index1=num1.size()-1 ; 
-        int index2=num2.size()-1  ; 
-        string ans ; 
-        int carry =0 ; int  sum; 
-        while (index1>=0&& index2>=0){
-            sum=(num1[index1]-'0') +(num2[index2]-'0' +carry) ; 
-            carry=sum/10 ; 
-            char c='0'+(sum%10) ;
-            ans+=c ; 
-            index2-- ; 
-            index1-- ; //Addition done from previous 
-         }
-        // To add the remaining 
-        while (index1>=0){
-            sum = (num1[index1]-'0') +carry ; 
-            carry =sum/10 ; 
-            char c ='0'+(sum%10) ;
-            ans+=c ;
-            index1-- ; 
+        int i = num1.size() - 1;
+        int j = num2.size() - 1;
 
+        int carry = 0;
+        string ans = "";
 
+        while (i >= 0 || j >= 0 || carry) {
+            int sum = carry;
 
+            if (i >= 0) {
+                sum += num1[i] - '0';
+                i--;
+            }
+
+            if (j >= 0) {
+                sum += num2[j] - '0';
+                j--;
+            }
+
+            ans += char('0' + sum % 10);
+            carry = sum / 10;
         }
-        while(index2>=0){
-            sum = (num2[index2]-'0') +carry ; 
-            carry =sum/10 ; 
-            char c ='0'+(sum%10) ;
-            ans+=c ;
-            index2-- ; 
-        }
-        if (carry){
-            ans+='1' ; 
-           
-        }
-         reverse(ans.begin(), ans.end()) ;
-        return ans  ; 
 
+        reverse(ans.begin(), ans.end());
 
-        
+        return ans;
     }
 };
 ```
