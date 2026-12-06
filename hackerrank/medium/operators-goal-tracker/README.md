@@ -68,7 +68,7 @@ Here, S=6000, D=2455 and N=7. The user needs to take 3545 more steps (6000- 2455
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T16:31:53.509Z  
+**Submitted:** 2026-12-06T16:33:46.717Z  
 
 ```java
 import java.io.*;
@@ -88,6 +88,9 @@ public class Solution {
         int rem = d/c ; 
         if (d==0){
             rem =0 ;
+        }
+        else {
+            rem = (int) Math.round((double) d / c);
         }
         System.out.println(rem) ;
      }
