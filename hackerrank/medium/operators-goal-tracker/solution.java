@@ -16,6 +16,9 @@ public class Solution {
         if (d==0){
             rem =0 ;
         }
+        else {
+            rem = (int) Math.round((double) d / c);
+        }
         System.out.println(rem) ;
      }
 }
