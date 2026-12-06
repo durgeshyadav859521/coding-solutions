@@ -78,7 +78,7 @@ The output consists of a single integer which represents the profit obtained by 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T16:06:33.169Z  
+**Submitted:** 2026-12-06T16:08:18.150Z  
 
 ```java
 import java.io.*;
