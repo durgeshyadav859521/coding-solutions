@@ -67,7 +67,7 @@ The year 2023 is not divisible by 4, so it is not a leap year.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T11:34:35.963Z  
+**Submitted:** 2026-12-07T11:34:53.730Z  
 
 ```java
 import java.io.*;
