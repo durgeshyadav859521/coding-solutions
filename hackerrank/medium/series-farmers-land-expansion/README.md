@@ -84,7 +84,7 @@ Thus, the output for n = 3 is: 4,5,9
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T12:54:46.593Z  
+**Submitted:** 2026-12-20T12:55:43.368Z  
 
 ```java
 import java.io.*;
